@@ -24,6 +24,30 @@
           "value": "该上端点给出每个有限单向循环大小下绕行电流四阶与二阶累积量比值的最优上界。"
         }
       },
+      "review": {
+        "boundary_cases": "Repeated rates and n = 2 are included. Rates tending to zero only occur in the sharpness limit. A size-one algebraic extension has ratio 1.",
+        "correspondence": {
+          "conclusion": "For every such n all the kurtosis values are strictly below 1 and 1 is the least upper bound of that size’s range.",
+          "correspondence": "The English manuscript, Chinese publication fields and Lean quantify over the same sizes and rate vectors, and agree on the ratio, strict inequality and least upper bound.",
+          "definitions": "K is the ratio in Eq. (4). Appendix Eqs. (A.2), (A.4) and (A.7)–(A.10) give its expression in inverse-rate power sums.",
+          "hypotheses": "Eq. (75) yields one positive rate per clockwise stage. The frozen proposition uses a finite size n ≥ 2 with all rates strictly positive.",
+          "reviewer": "site-review-kGBXF3uNLDXj9pl2LlYqzCv3u42f5-E_txEdMwjooRo",
+          "scope": "The proposition resolves the unidirectional upper kurtosis endpoint. Lower-endpoint, other cumulant combinations, and bidirectional claims have separate scopes.",
+          "source_statement": "Eq. (22) and the upper branch of Eq. (77) give the kurtosis endpoint 1. The post-Eq. (81) discussion and Appendix pp. 15–16 locate the numerical general-rate conjecture and the one-slow-rate limit."
+        },
+        "dependencies": "The passage from stochastic model to the displayed ratio is an algebraic substitution from the paper’s renewal identities. The Lean target states the exact resulting real inequality and range property.",
+        "domains": "Natural cycle sizes n ≥ 2, real vectors indexed by Fin n with every entry positive, and the real range of the resulting cumulant ratio.",
+        "evidence": {
+          "audit_sha256": "1bf683d477d292b7b60f5cb3f4d0d576eafaf52545a8814cf016e22ee76db9e1",
+          "owner_pull_request": 1,
+          "proposal_sha256": "44aa6ba7c71ad8da88d135ac2545159a4b0977753deaf28572d098d5eac9dcdf"
+        },
+        "nonvacuity": "The all-ones vector is available at every allowed size, and the one-slow-rate family gives a positive approximating sequence at every fixed size.",
+        "preparer": "site-publication-76d0b728372a49a8362c38cffea56e0c0b80765c",
+        "reviewer": "site-review-kGBXF3uNLDXj9pl2LlYqzCv3u42f5-E_txEdMwjooRo",
+        "source_sha256": "6abb9f4287a5a0b5e42679f12a5987d74f315aca8d4bfe52e48e62763ccf26b8",
+        "target_digest": "a94c943dbfd3e82146351dcba2fd257ba93a681790ccdb9f136813d316d9e9ca"
+      },
       "source": {
         "authors": [
           "Krzysztof Ptaszyński"
@@ -34,7 +58,7 @@
         "revision": "76d0b728372a49a8362c38cffea56e0c0b80765c",
         "sha256": "6abb9f4287a5a0b5e42679f12a5987d74f315aca8d4bfe52e48e62763ccf26b8"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "a94c943dbfd3e82146351dcba2fd257ba93a681790ccdb9f136813d316d9e9ca"
     }
   }
