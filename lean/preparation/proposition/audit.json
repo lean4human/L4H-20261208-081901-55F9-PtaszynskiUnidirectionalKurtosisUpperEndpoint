@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At n = 2 the two successive holding stages still define a winding through the marked step. A one-coordinate extension has K = 1.",
+      "clause": "positive-clockwise-rates",
+      "conclusion": "The bound is required for every admissible vector at every fixed admissible size.",
+      "definitions": "Fin n has one index for each forward transition in the ordered cycle of Eq. (75).",
+      "dependencies": "Eq. (75) and Appendix Eq. (A.6) give the clockwise successor model and its waiting-time factorization.",
+      "hypotheses": "All rates are finite strictly positive reals. Equal rates are allowed.",
+      "nonvacuity": "The all-ones vector is admissible at every n ≥ 2.",
+      "quantifiers": "Every natural size n at least two and every length-n vector of positive real rates.",
+      "scope_and_credit": "Krzysztof Ptaszyński specifies the model. The target addresses its unidirectional kurtosis upper endpoint.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The denominators are positive on the stated domain, including repeated rates and two stages.",
+      "clause": "cumulant-ratio",
+      "conclusion": "Dividing the fourth scaled winding-current cumulant by the second gives the rational expression for K.",
+      "definitions": "The reciprocal-power sums R₁, R₂, R₃ and R₄ give waiting-time cumulants R₁, R₂, 2R₃ and 6R₄.",
+      "dependencies": "Eq. (4), Appendix Eqs. (A.2), (A.4) and (A.7)–(A.10).",
+      "hypotheses": "For positive rates with n ≥ 2, R₁ and R₂ are strictly positive.",
+      "nonvacuity": "With all rates 1, each Rⱼ is n and K is 1/n².",
+      "quantifiers": "The sum runs over all n forward rates at each natural exponent j used by the expression.",
+      "scope_and_credit": "The cumulant and waiting-time formulas are Ptaszyński’s. The fixed TrureTuring kurtosis definition agrees definitionally.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The expression remains valid for positive equal rates. Zero rates are outside the domain.",
+      "clause": "kurtosis-formula",
+      "conclusion": "The three coefficients are 15, −20 and 6, with the powers and factors of R₁ and R₂ shown in the frozen target.",
+      "definitions": "Divide 15κ₂³/κ₁⁷ − 10κ₂κ₃/κ₁⁶ + κ₄/κ₁⁵ by κ₂/κ₁³ and substitute the four waiting-time cumulants.",
+      "dependencies": "The current population cumulants used here are the scaled winding-current cumulants in the paper’s Eq. (4).",
+      "hypotheses": "κ₁ = R₁ > 0 and κ₂ = R₂ > 0 justify the division and cancellation.",
+      "nonvacuity": "For the all-ones vector the ratio is 1/n².",
+      "quantifiers": "The formula applies to each positive rate vector.",
+      "scope_and_credit": "The rational ratio follows from Ptaszyński’s published renewal formulas.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The slow-rate limit can approach 1 through admissible vectors. The zero rate itself is excluded.",
+      "clause": "strict-upper-bound",
+      "conclusion": "A strict upper bound by 1 excludes attainment by any finite positive rate vector.",
+      "definitions": "K is the same normalized winding-current cumulant ratio as in Eq. (4).",
+      "dependencies": "Eq. (22) summarizes the bound and the upper branch of Eq. (77) identifies the limiting endpoint. The Appendix gives the numerical extremal-family conjecture.",
+      "hypotheses": "Only the admissible size and strict positivity conditions are used.",
+      "nonvacuity": "The all-ones vector has K = 1/n² < 1 for n ≥ 2.",
+      "quantifiers": "The inequality holds for every positive vector at every fixed n ≥ 2.",
+      "scope_and_credit": "Ptaszyński proposed the endpoint and computed the family limit. The all-positive-vector assertion is the conjectural upper-endpoint subquestion.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For positive a tending to zero, (a,1,…,1) is admissible at fixed n. The ratio tends to 1, as seen by normalizing the inverse rates to (1,a,…,a).",
+      "clause": "fixed-size-sharpness",
+      "conclusion": "The least upper bound at every fixed size equals 1.",
+      "definitions": "IsLUB requires 1 to bound the range and be at most every upper bound of the range.",
+      "dependencies": "The discussion after Eq. (81) and Appendix p. 16 give the a → 0 limit for the one-slow-rate family.",
+      "hypotheses": "The existential witness for each value uses strictly positive finite rates.",
+      "nonvacuity": "Those positive vectors give actual values in the range for each n, and the sequence has limit 1.",
+      "quantifiers": "At each n ≥ 2 the range is over all strictly positive vectors with that same n.",
+      "scope_and_credit": "The fixed-size limit within the family is credited to Ptaszyński. IsLUB expresses sharpness on the entire stated domain.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "44aa6ba7c71ad8da88d135ac2545159a4b0977753deaf28572d098d5eac9dcdf",
+  "repository": "lean4human/L4H-20261208-081901-55F9-PtaszynskiUnidirectionalKurtosisUpperEndpoint",
+  "reviewer_operation": "site-review-kGBXF3uNLDXj9pl2LlYqzCv3u42f5-E_txEdMwjooRo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Ptaszyński’s v4 Appendix gives the renewal cumulants for a positive unidirectional cycle. Substitution into Eq. (4) gives the frozen ratio with positive denominators. The Appendix calls the all-rate extremal-family reduction a numerical conjecture and explicitly gives the upper limit 1 as the exceptional rate tends to zero. At each fixed size n ≥ 2, rescale the inverse rates of (a,1,…,1) to (1,a,…,a). The four power sums tend to 1 and the ratio tends to 15 − 20 + 6 = 1. Thus the target’s IsLUB captures that sharp endpoint over the whole positive range. The strict bound formalizes nonattainment by an admissible rate vector. Both languages and the registered Target.lean agree, with original conjecture and family calculation credited to Krzysztof Ptaszyński.",
+  "source_digest": "6abb9f4287a5a0b5e42679f12a5987d74f315aca8d4bfe52e48e62763ccf26b8",
+  "target_id": "proposition"
+}
