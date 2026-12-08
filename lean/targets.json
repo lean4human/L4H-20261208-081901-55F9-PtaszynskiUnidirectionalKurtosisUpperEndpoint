@@ -9,5 +9,33 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-081901-55F9-PtaszynskiUnidirectionalKurtosisUpperEndpoint",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Fix a finite cycle size $N\\ge 2$. Let $k=(k_1,\\ldots,k_N)$ be the strictly positive clockwise rates of the cycle. Define the inverse-rate power sums and the winding-current kurtosis by\n\n$$\nR_j(k)=\\sum_{i=1}^{N}k_i^{-j},\\qquad\nK(k)=\\frac{15R_2(k)^2}{R_1(k)^4}-\\frac{20R_3(k)}{R_1(k)^3}\n     +\\frac{6R_4(k)}{R_1(k)^2R_2(k)}.\n$$\n\nProve that $K(k)<1$ for every such vector, and that the supremum of $K(k)$ over all such vectors is $1$ for each fixed $N$. Thus no finite positive rate vector in this domain attains the endpoint.",
+          "title": "Ptaszyński’s sharp upper endpoint for winding-current kurtosis in a unidirectional cycle",
+          "value": "The endpoint gives the best possible upper bound on the fourth-to-second winding-current cumulant ratio for each finite unidirectional cycle size."
+        },
+        "zh": {
+          "statement": "固定有限循环大小 $N\\ge 2$。设 $k=(k_1,\\ldots,k_N)$ 是该循环严格为正的顺时针跃迁速率向量。定义逆速率幂和与绕行电流峰度\n\n$$\nR_j(k)=\\sum_{i=1}^{N}k_i^{-j},\\qquad\nK(k)=\\frac{15R_2(k)^2}{R_1(k)^4}-\\frac{20R_3(k)}{R_1(k)^3}\n     +\\frac{6R_4(k)}{R_1(k)^2R_2(k)}.\n$$\n\n证明每个这样的向量都满足 $K(k)<1$，且对每个固定的 $N$，这些 $K(k)$ 值的上确界为 $1$。因此，定义域内所有有限正速率向量的峰度都严格低于该上端点。",
+          "title": "Ptaszyński 单向循环绕行电流峰度的尖锐上端点",
+          "value": "该上端点给出每个有限单向循环大小下绕行电流四阶与二阶累积量比值的最优上界。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Krzysztof Ptaszyński"
+        ],
+        "locator": "arXiv:2204.08421v4, § III E 1, p. 8, Eq. (77), upper branch, and Appendix, pp. 15–16.",
+        "path": "README.md",
+        "prior_credit": "Ptaszyński gave the renewal-cumulant formulas, the numerical conjecture on the extremal rate family, and the analytic limit 1 in that family. The cited TrureTuring definition and normalization concern the same kurtosis. Its sharp endpoint theorem concerns the lower endpoint.",
+        "revision": "76d0b728372a49a8362c38cffea56e0c0b80765c",
+        "sha256": "6abb9f4287a5a0b5e42679f12a5987d74f315aca8d4bfe52e48e62763ccf26b8"
+      },
+      "state": "preparing",
+      "target_digest": "a94c943dbfd3e82146351dcba2fd257ba93a681790ccdb9f136813d316d9e9ca"
+    }
+  }
 }
